@@ -1,0 +1,12 @@
+{
+  "name": "day7-motivational-quotes-api",
+  "version": "1.0.0",
+  "description": "A Node.js API that returns motivational quotes.",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "author": "Esther Waruingi",
+  "license": "MIT"
+}
